@@ -20,3 +20,21 @@ gene_totals <- dat_long |>
   summarise(total_counts = sum(Count)) |>
   arrange(desc(total_counts))
 head(gene_totals)
+# Results: Gene280, Gene74, Gene212, Gene64
+
+# Per-group summary table with mean, median, sd of counts per genotype x microbiota group, for the four genes
+top_genes <- c("Gene280", "Gene74", "Gene212", "Gene64")
+
+group_summary <- dat_long |>
+filter(Gene %in% top_genes) |>
+  group_by(Gene, Genotype, Microbiota) |>
+  summarise(mean_count = mean(Count),
+    median_count = median(Count),
+    sd_count = sd(Count),
+    n_fish = n())
+
+str(group_summary)
+unique(group_summary$Gene)
+
+# Write csv file to results/
+write_csv(group_summary, "results/genes_top4_analysis.csv")
