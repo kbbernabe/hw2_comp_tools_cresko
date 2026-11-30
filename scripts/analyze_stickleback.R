@@ -38,3 +38,13 @@ unique(group_summary$Gene)
 
 # Write csv file to results/
 write_csv(group_summary, "results/genes_top4_analysis.csv")
+
+# Compute mean and variance of all 600 genes and save table to results/
+all_genes_summary <- dat_long |>
+  group_by(Gene) |>
+  summarise(mean_count = mean(Count),
+    var_count = var(Count))
+str(all_genes_summary)
+
+# Write csv file to results/
+write_csv(all_genes_summary, "results/all_genes_analysis.csv")
