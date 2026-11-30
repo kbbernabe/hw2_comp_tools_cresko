@@ -1,6 +1,7 @@
 # Set up libraries
 library(tidyverse)
 library(readr)
+library(svglite)
 
 # Read dataset
 dat <- read_tsv("data/Stickle_RNAseq.tsv")
@@ -48,3 +49,18 @@ str(all_genes_summary)
 
 # Write csv file to results/
 write_csv(all_genes_summary, "results/all_genes_analysis.csv")
+
+# Plotting two figures
+## Figure 1: violin plots
+violin_top4 <- dat_long |>
+  filter(Gene %in% top_genes) |>
+  ggplot(aes(x = `Geno&Micro`, y = Count, col = `Geno&Micro`)) +
+  geom_violin() +
+  geom_jitter() +
+  facet_wrap(~ Gene, scales = "free_y") +
+  theme_bw()
+violin_top4
+ggsave("results/top4genes_summary.svg", violin_top4)
+ggsave("results/top4genes_summary.png", violin_top4, dpi = 300)
+
+## Figure 2: mean-variance of all 600 genes
