@@ -26,7 +26,7 @@ The data are not tracked in this repository. Download the file and place it in `
 
 ```bash
 conda env create -f environment.yml
-conda activate [environment name]
+conda activate hw2
 ```
 
 ## Reproducing the results
