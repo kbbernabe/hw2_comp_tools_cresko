@@ -1,0 +1,52 @@
+---
+title: "Homework 2 Quarto Report"
+author: "Kristine Bernabe"
+format: html
+---
+
+```{r}
+#| label: setup
+#| include: false
+source("scripts/analyze_stickleback.R")
+```
+
+## The data
+
+The data focuses on 80 threespine sticklebacks and their respective RNA-seq counts. Data was provided by Dr. Bill Cresko for the purposes of this class and analysis. There were 2 host genotypes with 2 microbiotia treatments. Within per group, there were 20 finish and 600 genes.  
+
+## Methods
+To pick my four genes to analyze, I decided to pick the top four genes with the most total counts across all fish. After summing up gene counts across all fish, my top four genes were [insert variable]?
+
+
+
+\[Your text. Example of inline code: This dataset contained `r n_fish` fish and `r n_genes` genes. I focused on `r paste(top_genes, collapse = ", ")`.\]
+
+## Results
+
+[Your text, referencing @fig-violin.]
+
+```{r}
+#| label: fig-violin
+#| fig-cap: "Your caption here."
+#| echo: false
+
+knitr::include_graphics("results/top4_genes_violin.png")
+```
+
+[Your text, referencing @fig-meanvar and the equation below.]
+
+$$
+P(X = k) = \frac{\lambda^k e^{-\lambda}}{k!}
+$$
+
+```{r}
+#| label: fig-meanvar
+#| fig-cap: "Your caption here."
+#| echo: false
+
+knitr::include_graphics("results/mean_variance.png")
+```
+
+## Methods
+
+\[Your text: where the analysis ran (e.g. R version, WSL/Ubuntu, conda environment), and the repository URL: https://github.com/yourusername/yourrepo\]
