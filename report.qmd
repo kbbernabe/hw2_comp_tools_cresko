@@ -15,7 +15,7 @@ n_genes <- n_distinct(dat_long$Gene)
 
 ## Data
 
-The data focuses on `r n_fish` threespine sticklebacks and their respective RNA-seq counts. Data were provided by Dr. Bill Cresko for the purposes of this class and analysis. There were 2 host genotypes with 2 microbiota treatments. Each group contained 20 fish and each fish had counts for `r n_genes`. 
+The data focuses on `r n_fish` threespine sticklebacks and their respective RNA-seq counts. Data were provided by Dr. Bill Cresko for the purposes of this class and analysis. There were 2 host genotypes with 2 microbiota treatments. Each group contained 20 fish and each fish had counts for `r n_genes` genes. 
 
 ## Methods
 
@@ -50,3 +50,4 @@ meanvar_all
 $$
 P(X = k) = \frac{\lambda^k e^{-\lambda}}{k!}
 $$
+where λ is both the mean and the variance.
