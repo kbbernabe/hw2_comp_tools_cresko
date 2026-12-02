@@ -50,4 +50,4 @@ meanvar_all
 $$
 P(X = k) = \frac{\lambda^k e^{-\lambda}}{k!}
 $$
-where λ is both the mean and the variance.
+where $\lambda$ is both the mean and the variance.

@@ -108,14 +108,14 @@ window.Quarto = {
 
 <section id="data" class="level2">
 <h2 class="anchored" data-anchor-id="data">Data</h2>
-<p>The data focuses on 80 threespine sticklebacks and their respective RNA-seq counts. Data were provided by Dr.&nbsp;Bill Cresko for the purposes of this class and analysis. There were 2 host genotypes with 2 microbiota treatments. Each group contained 20 fish and each fish had counts for 600.</p>
+<p>The data focuses on 80 threespine sticklebacks and their respective RNA-seq counts. Data were provided by Dr.&nbsp;Bill Cresko for the purposes of this class and analysis. There were 2 host genotypes with 2 microbiota treatments. Each group contained 20 fish and each fish had counts for 600 genes.</p>
 </section>
 <section id="methods" class="level2">
 <h2 class="anchored" data-anchor-id="methods">Methods</h2>
 <p>To pick my four genes to analyze, I decided to go with the four genes that had the highest total read counts across all the fish. To do this, I summed up all gene counts for each gene, and determined the top four.</p>
 <p>I also conducted basic statistics on the dataset by finding the mean, median, and standard deviation of gene counts per genotype-microbiota group for each of my four genes.</p>
 <p>Next, I computed the mean and variance of all 600 genes.</p>
-<p>The analysis ran on Positron in R version 4.6.0 (2026-04-24 ucrt) within a conda environment on Ubuntu (WSL). The following results are posted on my GitHub Repository:</p>
+<p>The analysis ran on Positron in R version 4.6.0 (2026-04-24 ucrt) within a conda environment on Ubuntu (WSL). The following results are posted on my GitHub Repository: https://github.com/kbbernabe/hw2_comp_tools_cresko.</p>
 </section>
 <section id="results" class="level2">
 <h2 class="anchored" data-anchor-id="results">Results</h2>
@@ -142,7 +142,7 @@ Figure&nbsp;1: Distribution of top four genes, in terms of total gene counts.
 <img src="report_files/figure-html/fig-meanvar-1.png" class="img-fluid figure-img" width="672">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-meanvar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: Mean and variance of read counts for all 600 genes on log scales. The line shows variance equal to the mean.
+Figure&nbsp;2: Mean and variance of read counts for all 600 genes on log scales. The red line shows variance equal to the mean.
 </figcaption>
 </figure>
 </div>
@@ -150,7 +150,7 @@ Figure&nbsp;2: Mean and variance of read counts for all 600 genes on log scales.
 </div>
 <p><a href="#fig-meanvar" class="quarto-xref">Figure&nbsp;2</a> shows the variance of all 600 genes relative to the variance-equals-mean line. Under a Poisson distribution, the variance of a count equals its mean, so genes with Poisson-distributed counts would fall on this line (red). <span class="math display">\[
 P(X = k) = \frac{\lambda^k e^{-\lambda}}{k!}
-\]</span></p>
+\]</span> where <span class="math inline">\(\lambda\)</span> is both the mean and the variance.</p>
 </section>
 
 </main>
