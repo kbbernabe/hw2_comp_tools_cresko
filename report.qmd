@@ -1,7 +1,9 @@
 ---
 title: "Homework 2 Quarto Report"
 author: "Kristine Bernabe"
-format: html
+format: 
+    html:
+    embed-resources: true
 ---
 
 ```{r}
