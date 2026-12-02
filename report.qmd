@@ -25,7 +25,7 @@ I also conducted basic statistics on the dataset by finding the mean, median, an
 
 Next, I computed the mean and variance of all `r n_genes` genes.
 
-The analysis ran on Positron in `r R.version.string` within a conda environment on Ubuntu (WSL). The following results are posted on my GitHub Repository:
+The analysis ran on Positron in `r R.version.string` within a conda environment on Ubuntu (WSL). The following results are posted on my GitHub Repository: https://github.com/kbbernabe/hw2_comp_tools_cresko.
 
 ## Results
 ```{r}
@@ -40,7 +40,7 @@ My results showed `r paste(top_genes, collapse = ", ")` were the top genes. @fig
 
 ```{r}
 #| label: fig-meanvar
-#| fig-cap: "Mean and variance of read counts for all 600 genes on log scales. The line shows variance equal to the mean."
+#| fig-cap: "Mean and variance of read counts for all 600 genes on log scales. The red line shows variance equal to the mean."
 #| echo: false
 
 meanvar_all
