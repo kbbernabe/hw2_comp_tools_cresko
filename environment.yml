@@ -1,0 +1,9 @@
+name: hw2
+channels:
+  - conda-forge
+dependencies:
+  - r-rmarkdown
+  - r-base
+  - r-tidyverse
+  - r-svglite
+  - r-knitr
