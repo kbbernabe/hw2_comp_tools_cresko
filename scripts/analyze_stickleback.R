@@ -64,3 +64,12 @@ ggsave("results/top4genes_summary.svg", violin_top4)
 ggsave("results/top4genes_summary.png", violin_top4, dpi = 300)
 
 ## Figure 2: mean-variance of all 600 genes
+meanvar_all <- ggplot(all_genes_summary, aes(x = mean_count, y = var_count)) +
+  geom_point() +
+  geom_abline(intercept = 0, slope = 1, col = "red") +
+  scale_x_log10() +
+  scale_y_log10() +
+  theme_bw()
+meanvar_all
+ggsave("results/meanvarall_summary.svg", violin_top4)
+ggsave("results/meanvarall_summary.png", violin_top4, dpi = 300)
